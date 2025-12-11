@@ -7,4 +7,5 @@ requires-python = ">=3.12"
 dependencies = [
     "elf>=1.0.0",
     "shapely>=2.0.3",
+    "sympy>=1.14.0",
 ]
